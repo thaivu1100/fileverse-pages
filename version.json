@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/thaivu1100/fileverse-pages/releases/download/v1.5/FileVerse-v1.5.apk",
+  "versionCode": 13,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/thaivu1100/fileverse-pages/releases/download/v1.7/FileVerse-v1.7.apk",
   "forceUpdate": false,
-  "notes": "Đăng nhập Facebook và Google. Cải tiến giao diện và hiệu năng."
+  "notes": " App gọn nhẹ hơn. Cải tiến hiệu năng."
 }
