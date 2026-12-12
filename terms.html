@@ -7,85 +7,70 @@
 <meta name="description" content="Điều khoản sử dụng ứng dụng FileVerse: miễn phí, không quảng cáo, không cần tài khoản.">
 <link rel="icon" href="logo.png">
 <style>
-:root{--navy:#0a1633;--navy2:#0e2450;--blue:#0e7ab8;--cyan:#19c8e8;--ink:#12263a;--muted:#5b7186;--bg:#f2f7fc;--line:#e2edf6;--shadow:0 10px 30px rgba(10,35,70,.10)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+:root{--navy:#0b1b3a;--ink:#16283d;--muted:#5d7186;--blue:#0b74b8;--cyan:#16b8dc;--bg:#f6f9fc;--line:#e3ecf4;--shadow:0 1px 2px rgba(11,27,58,.05),0 12px 32px rgba(11,27,58,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.nav{position:sticky;top:0;z-index:50;background:rgba(10,22,51,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.nav-in{display:flex;align-items:center;gap:12px;min-height:62px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:19px}
-.brand img{width:38px;height:38px;border-radius:10px;display:block}
-.nav-links{margin-left:auto;display:flex;align-items:center;gap:6px}
-.nav-links a{color:#cfe6f7;font-size:15px;font-weight:600;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
-.nav-links a:hover{background:rgba(255,255,255,.10);color:#fff}
-.nav-links a.cta{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#fff;padding:10px 20px;box-shadow:0 6px 18px rgba(25,200,232,.35)}
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(640px 380px at 88% -20%,rgba(25,200,232,.35),transparent 60%),linear-gradient(150deg,var(--navy),var(--navy2) 55%,#0b3a6e)}
-.hero::after{content:"✦";position:absolute;right:10%;top:44px;color:rgba(255,255,255,.5);font-size:24px}
-.hero-in{padding:52px 0 58px;position:relative}
-.hero img{width:76px;height:76px;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.45);display:block;margin-bottom:18px}
-.hero h1{font-size:38px;line-height:1.15;margin:0 0 8px;letter-spacing:-.4px}
-.hero p{margin:0;color:#bfeaff;font-size:17px;font-weight:600}
-main{padding:40px 0 64px}
-.doc{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:36px 40px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:750;font-size:19px;letter-spacing:-.2px}
+.brand img{width:36px;height:36px;border-radius:10px;display:block}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:2px}
+.nav-links a{color:#3c5269;font-size:15px;font-weight:550;padding:10px 14px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:var(--navy);background:#eef4fa}
+.nav-links a.cta{background:linear-gradient(180deg,#1288c9,#0b6fae);color:#fff;font-weight:650;padding:10px 20px;border-radius:12px;margin-left:10px;box-shadow:0 8px 20px rgba(11,116,184,.26)}
+.hero{color:#fff;background:radial-gradient(680px 400px at 88% -20%,rgba(22,184,220,.18),transparent 62%),linear-gradient(180deg,#0d2147,var(--navy))}
+.hero-in{padding:60px 0 64px}
+.hero img{width:68px;height:68px;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.4);display:block;margin-bottom:18px}
+.hero h1{font-size:40px;line-height:1.12;letter-spacing:-.8px;margin:0 0 10px;font-weight:800}
+.hero p{margin:0;color:#a9c8e4;font-size:17px;font-weight:550}
+main{padding:44px 0 72px}
+.doc{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:40px 44px}
 .doc p,.doc li{font-size:16px}
 .doc .updated{color:var(--muted);font-size:14.5px;margin-top:0}
-.toc{background:#f2f9ff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;margin:22px 0 6px}
-.toc b{display:block;margin-bottom:8px;font-size:15px}
-.toc ol{margin:0;padding-left:20px}
-.toc li{margin:5px 0;font-size:15px}
-.toc a{font-weight:600}
-.doc h2{font-size:21px;margin:34px 0 10px;color:#0b3a6e;scroll-margin-top:84px}
+.toc{background:#f2f8fc;border:1px solid var(--line);border-radius:16px;padding:18px 24px;margin:22px 0 6px}
+.toc b{display:block;margin-bottom:8px;font-size:15px;color:var(--navy)}
+.toc ol{margin:0;padding-left:20px}.toc li{margin:5px 0;font-size:15px}.toc a{font-weight:600}
+.doc h2{font-size:21px;margin:36px 0 10px;color:var(--navy);letter-spacing:-.3px;scroll-margin-top:88px}
 .doc h2:first-of-type{margin-top:26px}
-.doc ul,.doc ol{padding-left:22px}
-.doc li{margin:6px 0}
-.callout{background:linear-gradient(135deg,#e9f8ff,#dff2ff);border:1px solid #bfe6fb;border-radius:18px;padding:18px 22px;margin:22px 0}
+.doc ul,.doc ol{padding-left:22px}.doc li{margin:6px 0}
+.callout{background:#eef7fd;border:1px solid #cfe8f8;border-radius:16px;padding:18px 22px;margin:22px 0}
 .callout p{margin:0}
-footer{background:var(--navy);color:#cfe6f7;padding:44px 0 36px}
-.foot-in{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;justify-content:space-between}
-.foot-brand{display:flex;gap:12px;align-items:center;color:#fff;font-weight:800;font-size:18px}
+.contact-box{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 4px}
+.contact-box a{display:block;border:1px solid var(--line);border-radius:16px;padding:18px 20px;color:var(--ink);background:#fbfdff}
+.contact-box a:hover{border-color:#c9dcee}
+.contact-box b{display:block;color:var(--navy);margin-bottom:2px}
+.contact-box span{color:var(--muted);font-size:14.5px;word-break:break-all}
+footer{background:var(--navy);color:#c3d7ec;padding:52px 0 38px}
+.foot-in{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;justify-content:space-between}
+.foot-brand{display:flex;gap:13px;align-items:center;color:#fff;font-weight:750;font-size:18px}
 .foot-brand img{width:44px;height:44px;border-radius:12px}
-.foot-brand small{display:block;font-weight:600;color:#9fc6e2;font-size:13.5px}
-.foot-links{display:flex;flex-wrap:wrap;gap:6px}
-.foot-links a{color:#cfe6f7;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
-.foot-links a:hover{background:rgba(255,255,255,.1);color:#fff}
-.copy{margin:26px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#8fb4d2}
-@media (max-width:640px){
-  .nav-links a:not(.cta){display:none}
-  .hero h1{font-size:31px}
-  .hero-in{padding:42px 0 46px}
-  .doc{padding:26px 22px;border-radius:20px}
-  main{padding:28px 0 48px}
-}
+.foot-brand small{display:block;font-weight:550;color:#8fb0d0;font-size:13.5px}
+.foot-links{display:flex;flex-wrap:wrap;gap:2px}
+.foot-links a{color:#c3d7ec;font-weight:550;font-size:15px;padding:10px 14px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.foot-links a:hover{background:rgba(255,255,255,.08);color:#fff}
+.copy{margin:30px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#7e9cbd}
+@media (max-width:640px){.wrap{padding:0 18px}.nav-links a:not(.cta){display:none}.hero h1{font-size:32px}.hero-in{padding:46px 0 50px}.doc{padding:28px 22px;border-radius:18px}main{padding:30px 0 52px}.contact-box{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<nav class="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="index.html"><img src="logo.png" alt="Logo FileVerse">FileVerse</a>
-    <div class="nav-links">
-      <a href="index.html#tinh-nang">Tính năng</a>
-      <a href="privacy.html">Chính sách</a>
-      <a href="xoa-du-lieu.html">Xóa dữ liệu</a>
-      <a class="cta" href="https://github.com/thaivu1100/fileverse-pages/releases/latest">Tải xuống</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap hero-in">
-    <img src="logo.png" alt="Logo FileVerse">
-    <h1>Điều khoản sử dụng</h1>
-    <p>Xem mọi file, mọi lúc, miễn phí.</p>
-  </div>
-</header>
-
-<main>
-  <div class="wrap">
-    <article class="doc">
-      <p class="updated">Cập nhật ngày 12/12/2026. Khi cài đặt và sử dụng FileVerse, bạn đồng ý với các điều khoản dưới đây. Nếu không đồng ý, bạn có thể gỡ cài đặt ứng dụng bất cứ lúc nào.</p>
+<nav class="nav"><div class="wrap nav-in">
+<a class="brand" href="index.html"><img src="logo.png" alt="Logo FileVerse">FileVerse</a>
+<div class="nav-links">
+<a href="index.html#tinh-nang">Tính năng</a>
+<a href="privacy.html">Chính sách</a>
+<a href="terms.html">Điều khoản</a>
+<a href="index.html#lien-he">Liên hệ</a>
+<a class="cta" data-download href="https://github.com/thaivu1100/fileverse-pages/releases/download/v1.9/FileVerse-v1.9.apk">Tải xuống</a>
+</div></div></nav>
+<header class="hero"><div class="wrap hero-in">
+<img src="logo.png" alt="Logo FileVerse">
+<h1>Điều khoản sử dụng</h1>
+<p>Xem mọi file, mọi lúc, miễn phí.</p>
+</div></header>
+<main><div class="wrap"><article class="doc">
+<p class="updated">Cập nhật ngày 12/12/2026. Khi cài đặt và sử dụng FileVerse, bạn đồng ý với các điều khoản dưới đây. Nếu không đồng ý, bạn có thể gỡ cài đặt ứng dụng bất cứ lúc nào.</p>
 
       <nav class="toc">
         <b>Mục lục</b>
@@ -132,29 +117,32 @@ footer{background:var(--navy);color:#cfe6f7;padding:44px 0 36px}
       <p>Tên gọi FileVerse, logo, giao diện và mã nguồn của ứng dụng thuộc về Thái Vũ. Bạn không được sao chép, bán lại hoặc phát hành lại ứng dụng dưới tên khác khi chưa được đồng ý.</p>
 
       <h2 id="lien-he">7. Cập nhật điều khoản và liên hệ</h2>
-      <p>Điều khoản có thể được cập nhật ở phiên bản sau; nội dung mới hiển thị trong ứng dụng và tại trang này. Mọi thắc mắc, bạn có thể liên hệ nhà phát triển Thái Vũ qua mục Câu hỏi thường gặp → Phản hồi hoặc đề xuất trong ứng dụng.</p>
-    </article>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-in">
-      <div class="foot-brand">
-        <img src="logo.png" alt="Logo FileVerse">
-        <div>FileVerse<small>Xem mọi file, mọi lúc, miễn phí.</small></div>
-      </div>
-      <div class="foot-links">
-        <a href="index.html">Trang chủ</a>
-        <a href="privacy.html">Chính sách bảo mật</a>
-        <a href="terms.html">Điều khoản sử dụng</a>
-        <a href="xoa-du-lieu.html">Xóa dữ liệu</a>
-        <a href="https://github.com/thaivu1100/fileverse-pages/releases/latest">Tải xuống</a>
-      </div>
-    </div>
-    <p class="copy">© Thái Vũ · FileVerse dành cho Android.</p>
-  </div>
-</footer>
-
+      <p>Điều khoản có thể được cập nhật ở phiên bản sau; nội dung mới hiển thị trong ứng dụng và tại trang này. Mọi thắc mắc, bạn có thể liên hệ nhà phát triển Thái Vũ qua email hoặc Facebook dưới đây.</p>
+<div class="contact-box">
+<a href="mailto:vudinhthai2010@gmail.com"><b>Email</b><span>vudinhthai2010@gmail.com</span></a>
+<a href="https://www.facebook.com/profile.php?id=61578179469680" target="_blank" rel="noopener"><b>Facebook</b><span>Nhắn tin cho nhà phát triển</span></a>
+</div>
+</article></div></main>
+<footer><div class="wrap">
+<div class="foot-in">
+<div class="foot-brand"><img src="logo.png" alt="Logo FileVerse"><div>FileVerse<small>Xem mọi file, mọi lúc, miễn phí.</small></div></div>
+<div class="foot-links">
+<a href="index.html">Trang chủ</a>
+<a href="privacy.html">Chính sách bảo mật</a>
+<a href="terms.html">Điều khoản sử dụng</a>
+<a href="xoa-du-lieu.html">Xóa dữ liệu</a>
+<a href="mailto:vudinhthai2010@gmail.com">Liên hệ</a>
+<a data-download href="https://github.com/thaivu1100/fileverse-pages/releases/download/v1.9/FileVerse-v1.9.apk">Tải xuống</a>
+</div></div>
+<p class="copy">© Thái Vũ · FileVerse dành cho Android.</p>
+</div></footer>
+<script>
+(function(){var API="https://api.github.com/repos/thaivu1100/fileverse-pages/releases/latest";
+fetch(API,{headers:{"Accept":"application/vnd.github+json"}}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+.then(function(rel){var a=(rel.assets||[]).filter(function(x){return /\.apk$/i.test(x.name||"");})[0];
+if(!a||!a.browser_download_url)return;
+document.querySelectorAll("[data-download]").forEach(function(el){el.href=a.browser_download_url;});})
+.catch(function(){});})();
+</script>
 </body>
 </html>
