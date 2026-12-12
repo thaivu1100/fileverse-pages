@@ -1,26 +1,133 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Xóa dữ liệu — FileVerse</title>
-<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f8fc;color:#12263a;line-height:1.65}header{background:linear-gradient(135deg,#0a1f3d,#0e4d7a);color:#fff;padding:36px 20px}main{max-width:760px;margin:0 auto;padding:24px 20px 48px}h1{margin:0 0 6px;font-size:28px}h2{margin:28px 0 8px;font-size:19px;color:#0e4d7a}p,li{font-size:15.5px}.slogan{opacity:.85;margin:0}footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#5b7186;font-size:14px}a{color:#0e7ab8}</style></head>
-<body><header><main style="padding:0"><h1>Xóa dữ liệu — FileVerse</h1><p class="slogan">Xem mọi file, mọi lúc, miễn phí.</p></main></header>
+<meta name="description" content="Hướng dẫn xóa toàn bộ dữ liệu của ứng dụng FileVerse trên điện thoại.">
+<link rel="icon" href="logo.png">
+<style>
+:root{--navy:#0a1633;--navy2:#0e2450;--blue:#0e7ab8;--cyan:#19c8e8;--ink:#12263a;--muted:#5b7186;--bg:#f2f7fc;--line:#e2edf6;--shadow:0 10px 30px rgba(10,35,70,.10)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,22,51,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav-in{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:19px}
+.brand img{width:38px;height:38px;border-radius:10px;display:block}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:6px}
+.nav-links a{color:#cfe6f7;font-size:15px;font-weight:600;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:rgba(255,255,255,.10);color:#fff}
+.nav-links a.cta{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#fff;padding:10px 20px;box-shadow:0 6px 18px rgba(25,200,232,.35)}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(640px 380px at 88% -20%,rgba(25,200,232,.35),transparent 60%),linear-gradient(150deg,var(--navy),var(--navy2) 55%,#0b3a6e)}
+.hero::after{content:"✦";position:absolute;right:10%;top:44px;color:rgba(255,255,255,.5);font-size:24px}
+.hero-in{padding:52px 0 58px;position:relative}
+.hero img{width:76px;height:76px;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.45);display:block;margin-bottom:18px}
+.hero h1{font-size:38px;line-height:1.15;margin:0 0 8px;letter-spacing:-.4px}
+.hero p{margin:0;color:#bfeaff;font-size:17px;font-weight:600}
+main{padding:40px 0 64px}
+.doc{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:36px 40px}
+.doc p,.doc li{font-size:16px}
+.doc .updated{color:var(--muted);font-size:14.5px;margin-top:0}
+.toc{background:#f2f9ff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;margin:22px 0 6px}
+.toc b{display:block;margin-bottom:8px;font-size:15px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0;font-size:15px}
+.toc a{font-weight:600}
+.doc h2{font-size:21px;margin:34px 0 10px;color:#0b3a6e;scroll-margin-top:84px}
+.doc h2:first-of-type{margin-top:26px}
+.doc ul,.doc ol{padding-left:22px}
+.doc li{margin:6px 0}
+.callout{background:linear-gradient(135deg,#e9f8ff,#dff2ff);border:1px solid #bfe6fb;border-radius:18px;padding:18px 22px;margin:22px 0}
+.callout p{margin:0}
+footer{background:var(--navy);color:#cfe6f7;padding:44px 0 36px}
+.foot-in{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;justify-content:space-between}
+.foot-brand{display:flex;gap:12px;align-items:center;color:#fff;font-weight:800;font-size:18px}
+.foot-brand img{width:44px;height:44px;border-radius:12px}
+.foot-brand small{display:block;font-weight:600;color:#9fc6e2;font-size:13.5px}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px}
+.foot-links a{color:#cfe6f7;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.foot-links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.copy{margin:26px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#8fb4d2}
+@media (max-width:640px){
+  .nav-links a:not(.cta){display:none}
+  .hero h1{font-size:31px}
+  .hero-in{padding:42px 0 46px}
+  .doc{padding:26px 22px;border-radius:20px}
+  main{padding:28px 0 48px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><img src="logo.png" alt="Logo FileVerse">FileVerse</a>
+    <div class="nav-links">
+      <a href="index.html#tinh-nang">Tính năng</a>
+      <a href="privacy.html">Chính sách</a>
+      <a href="xoa-du-lieu.html">Xóa dữ liệu</a>
+      <a class="cta" href="https://github.com/thaivu1100/fileverse-pages/releases/latest">Tải xuống</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <img src="logo.png" alt="Logo FileVerse">
+    <h1>Xóa dữ liệu</h1>
+    <p>Xem mọi file, mọi lúc, miễn phí.</p>
+  </div>
+</header>
+
 <main>
-<p>FileVerse không có máy chủ lưu dữ liệu người dùng: lịch sử, yêu thích, dấu trang, ghi chú, cài đặt và thông tin đăng nhập (tên/email/ảnh đại diện nếu bạn đăng nhập Google hoặc Facebook) đều chỉ lưu ngay trên điện thoại của bạn. Vì vậy bạn tự xóa được toàn bộ dữ liệu bất cứ lúc nào, không cần gửi yêu cầu cho nhà phát triển.</p>
+  <div class="wrap">
+    <article class="doc">
+      <p class="updated">Cập nhật ngày 12/12/2026.</p>
 
-<h2>Cách xóa toàn bộ dữ liệu</h2>
-<ol>
-<li>Mở <b>Cài đặt</b> trên điện thoại → <b>Ứng dụng</b> → <b>FileVerse</b> → <b>Lưu trữ</b> → <b>Xóa dữ liệu</b> (hoặc <b>Xóa bộ nhớ</b>). Toàn bộ dữ liệu cục bộ của ứng dụng bị xóa ngay lập tức.</li>
-<li>Hoặc gỡ cài đặt FileVerse — Android sẽ xóa toàn bộ dữ liệu cục bộ của ứng dụng theo.</li>
-</ol>
+      <div class="callout">
+        <p><b>FileVerse không có máy chủ lưu dữ liệu người dùng và không có tài khoản đăng nhập.</b> Lịch sử, yêu thích, dấu trang, ghi chú và cài đặt đều chỉ lưu ngay trên điện thoại của bạn, nên bạn tự xóa được toàn bộ dữ liệu bất cứ lúc nào, không cần gửi yêu cầu cho nhà phát triển.</p>
+      </div>
 
-<h2>Ngắt kết nối Google / Facebook</h2>
-<ul>
-<li>Trong FileVerse: mục <b>Tôi</b> → <b>Đăng xuất</b>.</li>
-<li>Trên Facebook: <b>Cài đặt → Ứng dụng và trang web</b> → tìm <b>FileVerse</b> → <b>Gỡ</b>. Việc này thu hồi quyền truy cập của ứng dụng vào tài khoản Facebook của bạn.</li>
-<li>Trên Google: vào <b>myaccount.google.com → Bảo mật → Quyền truy cập của bên thứ ba</b> → tìm <b>FileVerse</b> → <b>Xóa quyền truy cập</b>.</li>
-</ul>
+      <h2>Cách xóa toàn bộ dữ liệu</h2>
+      <ol>
+        <li>Mở <b>Cài đặt</b> trên điện thoại → <b>Ứng dụng</b> → <b>FileVerse</b> → <b>Lưu trữ</b> → <b>Xóa dữ liệu</b> (hoặc <b>Xóa bộ nhớ</b>). Toàn bộ dữ liệu cục bộ của ứng dụng bị xóa ngay lập tức.</li>
+        <li>Hoặc gỡ cài đặt FileVerse — Android sẽ xóa toàn bộ dữ liệu cục bộ của ứng dụng theo.</li>
+      </ol>
 
-<h2>Liên hệ</h2>
-<p>Nếu bạn cần hỗ trợ thêm về việc xóa dữ liệu, hãy liên hệ nhà phát triển Thái Vũ qua mục Câu hỏi thường gặp → Phản hồi hoặc đề xuất trong ứng dụng FileVerse.</p>
+      <h2>Xóa một phần dữ liệu trong ứng dụng</h2>
+      <ul>
+        <li><b>Lịch sử và yêu thích:</b> xóa từng mục trong mục Thư viện của ứng dụng.</li>
+        <li><b>Tệp đã xóa:</b> dọn sạch thùng rác trong ứng dụng để xóa hẳn.</li>
+        <li><b>Dấu trang và ghi chú:</b> xóa trực tiếp khi đang đọc tài liệu.</li>
+      </ul>
+
+      <h2>Liên hệ</h2>
+      <p>Nếu bạn cần hỗ trợ thêm về việc xóa dữ liệu, hãy liên hệ nhà phát triển Thái Vũ qua mục Câu hỏi thường gặp → Phản hồi hoặc đề xuất trong ứng dụng FileVerse. Xem thêm <a href="privacy.html">Chính sách bảo mật</a>.</p>
+    </article>
+  </div>
 </main>
-<footer>© Thái Vũ · FileVerse · <a href="privacy.html">Chính sách bảo mật</a> · <a href="terms.html">Điều khoản sử dụng</a></footer>
-</body></html>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <img src="logo.png" alt="Logo FileVerse">
+        <div>FileVerse<small>Xem mọi file, mọi lúc, miễn phí.</small></div>
+      </div>
+      <div class="foot-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="privacy.html">Chính sách bảo mật</a>
+        <a href="terms.html">Điều khoản sử dụng</a>
+        <a href="xoa-du-lieu.html">Xóa dữ liệu</a>
+        <a href="https://github.com/thaivu1100/fileverse-pages/releases/latest">Tải xuống</a>
+      </div>
+    </div>
+    <p class="copy">© Thái Vũ · FileVerse dành cho Android.</p>
+  </div>
+</footer>
+
+</body>
+</html>

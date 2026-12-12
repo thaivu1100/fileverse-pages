@@ -1,56 +1,169 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chính sách bảo mật — FileVerse</title>
-<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f8fc;color:#12263a;line-height:1.65}header{background:linear-gradient(135deg,#0a1f3d,#0e4d7a);color:#fff;padding:36px 20px}main{max-width:760px;margin:0 auto;padding:24px 20px 48px}h1{margin:0 0 6px;font-size:28px}h2{margin:28px 0 8px;font-size:19px;color:#0e4d7a}p,li{font-size:15.5px}.slogan{opacity:.85;margin:0}footer{max-width:760px;margin:0 auto;padding:0 20px 36px;color:#5b7186;font-size:14px}a{color:#0e7ab8}</style></head>
-<body><header><main style="padding:0"><h1>Chính sách bảo mật — FileVerse</h1><p class="slogan">Xem mọi file, mọi lúc, miễn phí.</p></main></header>
+<meta name="description" content="Chính sách bảo mật của ứng dụng FileVerse: không tài khoản, không quảng cáo, tài liệu xử lý ngay trên thiết bị.">
+<link rel="icon" href="logo.png">
+<style>
+:root{--navy:#0a1633;--navy2:#0e2450;--blue:#0e7ab8;--cyan:#19c8e8;--ink:#12263a;--muted:#5b7186;--bg:#f2f7fc;--line:#e2edf6;--shadow:0 10px 30px rgba(10,35,70,.10)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,22,51,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav-in{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:19px}
+.brand img{width:38px;height:38px;border-radius:10px;display:block}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:6px}
+.nav-links a{color:#cfe6f7;font-size:15px;font-weight:600;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:rgba(255,255,255,.10);color:#fff}
+.nav-links a.cta{background:linear-gradient(135deg,var(--cyan),var(--blue));color:#fff;padding:10px 20px;box-shadow:0 6px 18px rgba(25,200,232,.35)}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(640px 380px at 88% -20%,rgba(25,200,232,.35),transparent 60%),linear-gradient(150deg,var(--navy),var(--navy2) 55%,#0b3a6e)}
+.hero::after{content:"✦";position:absolute;right:10%;top:44px;color:rgba(255,255,255,.5);font-size:24px}
+.hero-in{padding:52px 0 58px;position:relative}
+.hero img{width:76px;height:76px;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.45);display:block;margin-bottom:18px}
+.hero h1{font-size:38px;line-height:1.15;margin:0 0 8px;letter-spacing:-.4px}
+.hero p{margin:0;color:#bfeaff;font-size:17px;font-weight:600}
+main{padding:40px 0 64px}
+.doc{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:36px 40px}
+.doc p,.doc li{font-size:16px}
+.doc .updated{color:var(--muted);font-size:14.5px;margin-top:0}
+.toc{background:#f2f9ff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;margin:22px 0 6px}
+.toc b{display:block;margin-bottom:8px;font-size:15px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin:5px 0;font-size:15px}
+.toc a{font-weight:600}
+.doc h2{font-size:21px;margin:34px 0 10px;color:#0b3a6e;scroll-margin-top:84px}
+.doc h2:first-of-type{margin-top:26px}
+.doc ul,.doc ol{padding-left:22px}
+.doc li{margin:6px 0}
+.callout{background:linear-gradient(135deg,#e9f8ff,#dff2ff);border:1px solid #bfe6fb;border-radius:18px;padding:18px 22px;margin:22px 0}
+.callout p{margin:0}
+footer{background:var(--navy);color:#cfe6f7;padding:44px 0 36px}
+.foot-in{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;justify-content:space-between}
+.foot-brand{display:flex;gap:12px;align-items:center;color:#fff;font-weight:800;font-size:18px}
+.foot-brand img{width:44px;height:44px;border-radius:12px}
+.foot-brand small{display:block;font-weight:600;color:#9fc6e2;font-size:13.5px}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px}
+.foot-links a{color:#cfe6f7;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.foot-links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.copy{margin:26px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#8fb4d2}
+@media (max-width:640px){
+  .nav-links a:not(.cta){display:none}
+  .hero h1{font-size:31px}
+  .hero-in{padding:42px 0 46px}
+  .doc{padding:26px 22px;border-radius:20px}
+  main{padding:28px 0 48px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><img src="logo.png" alt="Logo FileVerse">FileVerse</a>
+    <div class="nav-links">
+      <a href="index.html#tinh-nang">Tính năng</a>
+      <a href="terms.html">Điều khoản</a>
+      <a href="xoa-du-lieu.html">Xóa dữ liệu</a>
+      <a class="cta" href="https://github.com/thaivu1100/fileverse-pages/releases/latest">Tải xuống</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <img src="logo.png" alt="Logo FileVerse">
+    <h1>Chính sách bảo mật</h1>
+    <p>Xem mọi file, mọi lúc, miễn phí.</p>
+  </div>
+</header>
+
 <main>
-<p>Cập nhật ngày 12/12/2026, áp dụng cho ứng dụng FileVerse (Android, gói <code>com.thaivu.fileverse</code>) do Thái Vũ phát triển. Chính sách này viết bằng ngôn ngữ đơn giản để ai cũng hiểu ứng dụng làm gì với dữ liệu của bạn.</p>
+  <div class="wrap">
+    <article class="doc">
+      <p class="updated">Cập nhật ngày 12/12/2026, áp dụng cho ứng dụng FileVerse (Android, gói <code>com.thaivu.fileverse</code>) do Thái Vũ phát triển. Chính sách này viết bằng ngôn ngữ đơn giản để ai cũng hiểu ứng dụng làm gì với dữ liệu của bạn.</p>
 
-<h2>1. Nguyên tắc chung</h2>
-<ul>
-<li>FileVerse hoạt động offline là chính: mở và đọc tài liệu ngay trên điện thoại của bạn.</li>
-<li>Không quảng cáo. Không SDK theo dõi. Không thu thập dữ liệu hành vi.</li>
-<li>Tài liệu của bạn không bao giờ bị tự động tải lên máy chủ hay gửi cho bên thứ ba.</li>
-</ul>
+      <div class="callout">
+        <p><b>Tóm tắt ngắn gọn:</b> FileVerse không có tài khoản đăng nhập, không quảng cáo, không thu thập dữ liệu cá nhân. Tài liệu của bạn được xử lý ngay trên điện thoại và không bao giờ bị tải lên máy chủ.</p>
+      </div>
 
-<h2>2. Dữ liệu lưu trên thiết bị</h2>
-<p>Để tiện sử dụng, ứng dụng lưu ngay trên điện thoại của bạn: lịch sử tệp đã mở, danh sách yêu thích, dấu trang, ghi chú, vị trí đọc và các cài đặt (giao diện, cỡ chữ, mã PIN khóa ứng dụng dưới dạng đã băm một chiều). Dữ liệu này không rời khỏi thiết bị, trừ khi bạn tự bấm Xuất sao lưu hoặc Chia sẻ tệp.</p>
+      <nav class="toc">
+        <b>Mục lục</b>
+        <ol>
+          <li><a href="#nguyen-tac">Nguyên tắc chung</a></li>
+          <li><a href="#du-lieu">Dữ liệu lưu trên thiết bị</a></li>
+          <li><a href="#quyen">Quyền ứng dụng yêu cầu và lý do</a></li>
+          <li><a href="#chia-se">Chia sẻ và chuyển đổi tệp</a></li>
+          <li><a href="#tre-em">Trẻ em</a></li>
+          <li><a href="#quyen-nguoi-dung">Quyền của người dùng và xóa dữ liệu</a></li>
+          <li><a href="#thay-doi">Thay đổi chính sách</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ol>
+      </nav>
 
-<h2>3. Quyền ứng dụng yêu cầu và lý do</h2>
-<ul>
-<li><b>Internet:</b> chỉ dùng khi bạn tự bấm đăng nhập Google hoặc Facebook (tùy chọn) và khi ứng dụng kiểm tra bản cập nhật nếu bạn bật tính năng đó. Đọc tài liệu không cần Internet.</li>
-<li><b>Đọc tệp media</b> (khi bạn bấm Quét tài liệu): chỉ để liệt kê tài liệu trên máy. Bạn có thể từ chối và vẫn mở tệp bằng nút Mở tài liệu.</li>
-<li><b>Vân tay/khuôn mặt:</b> chỉ để mở khóa ứng dụng nếu bạn đặt khóa. Dữ liệu sinh trắc học do hệ điều hành Android quản lý, FileVerse không nhận được vân tay của bạn.</li>
-<li><b>Camera:</b> FileVerse mở ứng dụng camera của máy khi bạn quét tài liệu; ứng dụng không tự truy cập camera.</li>
-</ul>
+      <h2 id="nguyen-tac">1. Nguyên tắc chung</h2>
+      <ul>
+        <li>FileVerse hoạt động offline là chính: mở và đọc tài liệu ngay trên điện thoại của bạn.</li>
+        <li>Không cần tài khoản, không đăng nhập. Ứng dụng không thu thập tên, email, ảnh đại diện hay bất kỳ thông tin cá nhân nào.</li>
+        <li>Không quảng cáo. Không SDK theo dõi. Không thu thập dữ liệu hành vi.</li>
+        <li>Tài liệu của bạn không bao giờ bị tự động tải lên máy chủ hay gửi cho bên thứ ba.</li>
+      </ul>
 
-<h2>4. Đăng nhập Google và Facebook (tùy chọn)</h2>
-<p>Bạn không cần đăng nhập để dùng FileVerse, mọi chức năng đọc tài liệu dùng đầy đủ khi không có tài khoản. Nếu bạn chọn đăng nhập:</p>
-<ul>
-<li><b>Google:</b> ứng dụng chỉ nhận tên và địa chỉ email của bạn để hiển thị trong mục Tôi.</li>
-<li><b>Facebook:</b> ứng dụng chỉ nhận tên, địa chỉ email và ảnh đại diện công khai (quyền <code>public_profile</code> và <code>email</code>) để hiển thị trong mục Tôi.</li>
-<li>FileVerse không đọc email, không đọc tin nhắn, không truy cập danh bạ/bạn bè và không tải tài liệu của bạn lên Google hay Facebook.</li>
-<li>FileVerse không giữ mật khẩu Google/Facebook của bạn. Phiên đăng nhập lưu cục bộ trên thiết bị và bạn đăng xuất được bất cứ lúc nào trong mục Tôi.</li>
-</ul>
+      <h2 id="du-lieu">2. Dữ liệu lưu trên thiết bị</h2>
+      <p>Để tiện sử dụng, ứng dụng lưu ngay trên điện thoại của bạn: lịch sử tệp đã mở, danh sách yêu thích, dấu trang, ghi chú, vị trí đọc và các cài đặt (giao diện sáng/tối, cỡ chữ, mã PIN khóa ứng dụng dưới dạng đã băm một chiều). Dữ liệu này không rời khỏi thiết bị, trừ khi bạn tự bấm Xuất sao lưu hoặc Chia sẻ tệp.</p>
 
-<h2>5. Chia sẻ và chuyển đổi tệp</h2>
-<p>Khi bạn bấm Chia sẻ, tệp được gửi tới ứng dụng bạn chọn theo cơ chế của Android. Khi bạn chuyển đổi (ví dụ Word → PDF, gộp PDF), tệp mới được tạo ngay trên máy và lưu vào nơi bạn chọn. Tệp gốc không bị sửa đổi.</p>
+      <h2 id="quyen">3. Quyền ứng dụng yêu cầu và lý do</h2>
+      <ul>
+        <li><b>Internet:</b> chỉ dùng để kiểm tra và tải bản cập nhật mới của ứng dụng từ GitHub. Đọc tài liệu không cần Internet.</li>
+        <li><b>Đọc tệp media</b> (khi bạn bấm Quét tài liệu): chỉ để liệt kê tài liệu trên máy. Bạn có thể từ chối và vẫn mở tệp bằng nút Mở tài liệu.</li>
+        <li><b>Vân tay/khuôn mặt:</b> chỉ để mở khóa ứng dụng nếu bạn đặt khóa. Dữ liệu sinh trắc học do hệ điều hành Android quản lý, FileVerse không nhận được vân tay của bạn.</li>
+        <li><b>Camera:</b> FileVerse mở ứng dụng camera của máy khi bạn quét tài liệu; ứng dụng không tự truy cập camera.</li>
+      </ul>
 
-<h2>6. Trẻ em</h2>
-<p>FileVerse là ứng dụng đọc tài liệu phổ thông, không chứa nội dung không phù hợp và không thu thập dữ liệu của bất kỳ ai, kể cả trẻ em.</p>
+      <h2 id="chia-se">4. Chia sẻ và chuyển đổi tệp</h2>
+      <p>Khi bạn bấm Chia sẻ, tệp được gửi tới ứng dụng bạn chọn theo cơ chế của Android. Khi bạn chuyển đổi (ví dụ Word → PDF, gộp PDF), tệp mới được tạo ngay trên máy và lưu vào nơi bạn chọn. Tệp gốc không bị sửa đổi.</p>
 
-<h2>7. Quyền của người dùng và xóa dữ liệu</h2>
-<ul>
-<li>Bạn có quyền xóa toàn bộ dữ liệu của ứng dụng bất cứ lúc nào: xóa lịch sử trong Thư viện, dọn thùng rác, hoặc gỡ cài đặt FileVerse — dữ liệu cục bộ sẽ bị xóa theo.</li>
-<li>Bạn có quyền từ chối mọi quyền truy cập (media, vân tay) mà vẫn đọc tài liệu bằng nút Mở tài liệu.</li>
-<li>Nếu đã đăng nhập Google/Facebook, bạn đăng xuất ngay trong mục Tôi. Xem thêm hướng dẫn tại trang <a href="xoa-du-lieu.html">Xóa dữ liệu</a>.</li>
-</ul>
+      <h2 id="tre-em">5. Trẻ em</h2>
+      <p>FileVerse là ứng dụng đọc tài liệu phổ thông, không chứa nội dung không phù hợp và không thu thập dữ liệu của bất kỳ ai, kể cả trẻ em.</p>
 
-<h2>8. Thay đổi chính sách</h2>
-<p>Nếu chính sách thay đổi ở phiên bản sau, nội dung mới sẽ được hiển thị trong ứng dụng và cập nhật tại trang này.</p>
+      <h2 id="quyen-nguoi-dung">6. Quyền của người dùng và xóa dữ liệu</h2>
+      <ul>
+        <li>Bạn có quyền xóa toàn bộ dữ liệu của ứng dụng bất cứ lúc nào: xóa lịch sử trong Thư viện, dọn thùng rác, hoặc gỡ cài đặt FileVerse — dữ liệu cục bộ sẽ bị xóa theo.</li>
+        <li>Bạn có quyền từ chối mọi quyền truy cập (media, vân tay) mà vẫn đọc tài liệu bằng nút Mở tài liệu.</li>
+        <li>Xem hướng dẫn chi tiết tại trang <a href="xoa-du-lieu.html">Xóa dữ liệu</a>.</li>
+      </ul>
 
-<h2>9. Liên hệ</h2>
-<p>Mọi thắc mắc về quyền riêng tư, bạn có thể liên hệ nhà phát triển Thái Vũ qua mục Câu hỏi thường gặp → Phản hồi hoặc đề xuất trong ứng dụng FileVerse.</p>
+      <h2 id="thay-doi">7. Thay đổi chính sách</h2>
+      <p>Nếu chính sách thay đổi ở phiên bản sau, nội dung mới sẽ được hiển thị trong ứng dụng và cập nhật tại trang này.</p>
+
+      <h2 id="lien-he">8. Liên hệ</h2>
+      <p>Mọi thắc mắc về quyền riêng tư, bạn có thể liên hệ nhà phát triển Thái Vũ qua mục Câu hỏi thường gặp → Phản hồi hoặc đề xuất trong ứng dụng FileVerse.</p>
+    </article>
+  </div>
 </main>
-<footer>© Thái Vũ · FileVerse · <a href="terms.html">Điều khoản sử dụng</a> · <a href="xoa-du-lieu.html">Xóa dữ liệu</a></footer>
-</body></html>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <img src="logo.png" alt="Logo FileVerse">
+        <div>FileVerse<small>Xem mọi file, mọi lúc, miễn phí.</small></div>
+      </div>
+      <div class="foot-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="privacy.html">Chính sách bảo mật</a>
+        <a href="terms.html">Điều khoản sử dụng</a>
+        <a href="xoa-du-lieu.html">Xóa dữ liệu</a>
+        <a href="https://github.com/thaivu1100/fileverse-pages/releases/latest">Tải xuống</a>
+      </div>
+    </div>
+    <p class="copy">© Thái Vũ · FileVerse dành cho Android.</p>
+  </div>
+</footer>
+
+</body>
+</html>
